@@ -1,6 +1,6 @@
 ```
 [Unit]
-Description=CloudFlare DDNS Updater is a Python script that can keep your domains in sync with the dynamic IP address of the server
+Description=CloudFlare DDNS Updater
 
 [Install]
 WantedBy=multi-user.target
